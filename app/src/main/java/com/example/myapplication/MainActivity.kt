@@ -30,6 +30,7 @@ class MainActivity : AppCompatActivity() {
             startPeriodicWork(checkBoxCharger.isChecked,
                 checkBoxFullBattery.isChecked)
             textViewStatus.text = "Status running"
+            updateStatus()
         }
 
         buttonStop.setOnClickListener {

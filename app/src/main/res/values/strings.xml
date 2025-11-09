@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="period_not">Periodic notifications</string>
+    <string name="first_check_box">Only charger</string>
+    <string name="second_check_box">Only full charger</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="status_text">Status: Not running</string>
 </resources>
